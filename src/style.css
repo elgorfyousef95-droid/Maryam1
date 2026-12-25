@@ -240,3 +240,43 @@ body,.app{background:#050b16!important}
 .admin-queue{display:grid;gap:12px;margin:24px 0}.admin-applicant{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px;border:1px solid #ffffff1c;border-radius:14px;background:#ffffff08}.admin-applicant>div:first-child{display:grid;gap:7px}.admin-applicant b{color:#f1a0b8;letter-spacing:2px}.admin-applicant small{color:#bda9bc;font-size:11px}.admin-review-actions{display:flex;gap:8px}.admin-review-actions button{min-height:38px;padding:0 13px;font-size:11px}@media(max-width:600px){.admin-applicant{align-items:stretch;flex-direction:column}.admin-review-actions button{flex:1}}
 
 .admin-code-tools{margin-top:26px;padding-top:22px;border-top:1px solid #ffffff1c}.admin-code-tools h2{font-size:17px;margin:0 0 14px}.admin-code-fields{display:flex;align-items:center;gap:10px;margin-bottom:12px}.admin-code-fields select,.admin-code-fields input{height:44px;min-width:0;flex:1;padding:0 12px;border:1px solid #ffffff25;border-radius:10px;background:#ffffff0c;color:#fff}.admin-code-fields option{color:#111}.generated-code{width:100%;display:grid;gap:6px;margin-top:12px;padding:15px;border:1px dashed #ed78a0;border-radius:12px;background:#a51e4920;color:#fff}.generated-code b{font-size:26px;letter-spacing:8px}.generated-code small{font-size:10px;color:#e5b5c7}
+
+/* MARYAM cinematic Joker-inspired original jester visual system */
+.intro-screen.joker-intro{isolation:isolate;background:#08060c url('/images/maryam-jester-stage.svg') center/cover no-repeat}
+.intro-screen.joker-intro:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#07060df2 0%,#09070edb 38%,#0a071488 68%,#08060c44 100%),linear-gradient(0deg,#07060de8,transparent 40%,#07060d55)}
+.intro-screen.joker-intro .joker-vignette{background:radial-gradient(ellipse at 78% 45%,transparent 0%,#07050b66 64%,#05040aee 100%)}
+.intro-screen.joker-intro .joker-sigil{border-color:#d13b6b88;color:#f5a0bc;background:#120a18b8;box-shadow:0 0 60px #a51e4944}
+.intro-screen.joker-intro .intro-logo span{background:linear-gradient(145deg,#c52a5b,#55206f);box-shadow:0 12px 44px #b51d5044}
+.intro-screen.joker-intro .intro-center{max-width:680px;text-shadow:0 3px 30px #000}
+.intro-screen.joker-intro .intro-center h1{background:linear-gradient(100deg,#fff 15%,#f1a1ba 60%,#c99ae9);background-clip:text;color:transparent}
+.intro-screen.joker-intro .joker-start{background:linear-gradient(110deg,#b51f50,#662a83);border:1px solid #ff9ab955;box-shadow:0 15px 45px #9e174b55}
+.intro-screen.joker-intro .intro-ring circle:last-child{stroke:#e14e7c}
+.auth-screen{background:#07060c url('/images/maryam-jester-stage.svg') center/cover fixed no-repeat}
+.auth-screen:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(90deg,#08060de8,#08060dcf 48%,#08060d9c),linear-gradient(0deg,#09060ddd,transparent 65%);z-index:0}
+.auth-screen>.auth-visual,.auth-screen>.auth-panel{position:relative;z-index:1}
+.auth-visual{background:linear-gradient(135deg,#0c0713cc,#170916b8),url('/images/maryam-jester-stage.svg') 70% center/cover no-repeat!important;border-inline-end:1px solid #d84c7c33}
+.auth-art-core{background:radial-gradient(circle at 30% 25%,#a32b5b,#26112c 65%,#0b0911);border:1px solid #f28eae66;box-shadow:0 0 90px #a51e4940}
+.auth-art-core svg{color:#f2a1b9}
+.auth-panel{background:linear-gradient(145deg,#0b0811ed,#100a18e8)!important;backdrop-filter:blur(18px)}
+.auth-panel-top .brand-mark{background:linear-gradient(145deg,#bd2457,#672b85)!important;box-shadow:0 8px 30px #a51e4944}
+.auth-eyebrow{color:#ed83a5!important}
+.auth-submit{background:linear-gradient(110deg,#b51f50,#65277f)!important;box-shadow:0 10px 30px #a51e4933}
+.auth-switch button{color:#f09ab5!important}
+.phone-field{display:grid;grid-template-columns:minmax(145px,42%) minmax(0,1fr);gap:9px;align-items:stretch}
+.phone-field>select{width:100%;min-width:0;height:48px;padding:0 10px;border:1px solid #d98aa544;border-radius:12px;background:#ffffff0b;color:#f8eaf0;font:inherit;font-size:12px;outline:none}
+.phone-field>select:focus{border-color:#e46b92;box-shadow:0 0 0 3px #c52a5b22}
+.phone-field>select option{background:#17101e;color:#fff}
+.phone-field .input-wrap{min-width:0}
+.phone-field .input-wrap input{direction:ltr;text-align:left;min-width:0}
+.admin-screen{position:fixed;inset:0;z-index:1200;overflow:auto;background:#08060d;color:#f8edf4}
+.admin-backdrop{position:fixed;inset:0;background:radial-gradient(ellipse at 90% 8%,#9d1d4b38,transparent 35%),radial-gradient(ellipse at 8% 85%,#63277a35,transparent 38%),linear-gradient(135deg,#09070e,#160c1c 55%,#09070e);pointer-events:none}
+.admin-topbar,.admin-workspace{position:relative;z-index:1}
+.admin-topbar{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,72px);border-bottom:1px solid #ffffff18;background:#0b0812cc;backdrop-filter:blur(20px)}
+.admin-topbar>div{display:flex;align-items:center;gap:14px;letter-spacing:3px}.admin-topbar b{font-size:17px}.admin-topbar span{font-size:9px;color:#e77e9e}.admin-topbar button{border:1px solid #ffffff25;background:#ffffff0a;border-radius:10px;padding:10px 15px;color:#f2dce8}
+.admin-workspace{width:min(1180px,92vw);margin:42px auto 70px}.admin-heading small{font-size:10px;letter-spacing:3px;color:#ed83a5}.admin-heading h1{font-size:clamp(25px,4vw,42px);margin:12px 0}.admin-heading p,.admin-code-tools>p{color:#bca9bd;line-height:1.8}
+.admin-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}.admin-metrics>div{display:grid;gap:7px;padding:20px;border:1px solid #ffffff1b;border-radius:17px;background:linear-gradient(145deg,#1c1020dd,#100b17dd)}.admin-metrics b{font-size:28px;color:#f09ab5}.admin-metrics span{font-size:12px;color:#c8b4c6}
+.admin-section{padding:24px;margin:18px 0;border:1px solid #ffffff1b;border-radius:20px;background:#120d19df;box-shadow:0 20px 60px #0005}.admin-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.admin-section h2{margin:0 0 15px;font-size:19px}.admin-section-heading h2{margin:0}
+.admin-queue{display:grid;gap:12px;margin-top:18px}.admin-applicant{align-items:flex-start}.admin-applicant-info{display:grid;gap:7px;flex:1}.admin-applicant-info details{margin-top:8px;color:#e7cbd8}.admin-applicant-info summary{cursor:pointer;color:#f19ab6;font-size:12px}.admin-answer-review{max-height:220px;overflow:auto;padding:10px 14px;margin-top:8px;border-radius:10px;background:#0003}.admin-answer-review p{font-size:11px;color:#c9b5c6}
+.admin-empty{display:grid;justify-items:center;gap:9px;padding:35px;color:#c9b5c6;text-align:center}.admin-empty svg{color:#e68ba8}.admin-empty b{color:#fff}.admin-empty span{font-size:12px}
+.admin-code-tools{margin-top:18px;padding-top:24px;border-top:0}.admin-code-tools h2{font-size:19px}
+@media(max-width:760px){.intro-screen.joker-intro{background-position:62% center}.intro-screen.joker-intro:before{background:linear-gradient(90deg,#07060df2,#09070edb 58%,#0a0714a6),linear-gradient(0deg,#07060df0,transparent 50%)}.auth-screen{background-position:65% center}.auth-screen>.auth-visual{min-height:250px}.phone-field{grid-template-columns:minmax(125px,40%) minmax(0,1fr)}.admin-workspace{margin:24px auto 50px}.admin-metrics{gap:8px}.admin-metrics>div{padding:13px}.admin-metrics b{font-size:23px}.admin-metrics span{font-size:10px}.admin-section{padding:16px}.admin-applicant{flex-direction:column}.admin-review-actions{width:100%}.admin-review-actions button{flex:1}}

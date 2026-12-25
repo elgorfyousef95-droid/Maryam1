@@ -152,3 +152,9 @@ body,.app{background:#050b16!important}
 .page-intro p{color:#c0d2e4!important}
 .lesson-content{position:relative;isolation:isolate;background-image:linear-gradient(145deg,rgba(10,23,41,.97),rgba(5,14,27,.96)),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg')!important;background-size:cover!important;background-position:center!important}
 @media(max-width:600px){.page-intro{padding:23px 19px!important}.lesson-content{padding:22px!important}}
+
+.pwa-update-banner{position:fixed;z-index:1000;top:10px;left:50%;transform:translateX(-50%);width:min(94vw,560px);display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid #75e6df66;border-radius:15px;background:#0c1c30f5;box-shadow:0 18px 55px #0009;backdrop-filter:blur(16px);font-size:11px;color:#e8faff}
+.pwa-update-banner span{flex:1;line-height:1.7}
+.pwa-update-banner button{border:0;border-radius:10px;padding:10px 14px;background:linear-gradient(110deg,#68eddd,#8c8aff);color:#071522;font-weight:800;font-size:10px;white-space:nowrap}
+.pwa-update-banner .pwa-update-close{padding:4px 9px;background:#ffffff12;color:#dcefff;font-size:17px}
+@media(max-width:520px){.pwa-update-banner{top:6px;gap:7px;padding:9px}.pwa-update-banner button{padding:9px 10px;font-size:9px}}

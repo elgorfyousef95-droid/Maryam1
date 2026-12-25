@@ -7,41 +7,6 @@
 @media(max-width:760px){.topbar{height:65px;padding:0 14px;gap:10px}.mobile-menu{display:grid;flex-shrink:0}.brand{min-width:0;gap:8px}.brand small{display:none}.brand-mark{width:34px;height:34px}.top-search{display:none}.top-actions{gap:7px}.language-btn{height:36px;padding:0 9px}.login-btn{padding:10px 12px;font-size:10px}.profile-chip{font-size:0}.shell{display:block}.sidebar{position:fixed;z-index:30;top:65px;bottom:0;inset-inline-start:0;width:270px;height:auto;background:#0c1427;box-shadow:0 20px 50px #0008;transform:translateX(110%);transition:.25s;overflow:auto}.ltr .sidebar{transform:translateX(-110%)}.sidebar.open{transform:translateX(0)}.main{padding:15px 13px 22px}.hero{min-height:510px;padding:29px 21px;align-items:flex-start}.hero-copy{max-width:100%}.hero h1{font-size:29px}.hero-copy>p{font-size:10px;max-width:94%}.hero-art{width:230px;height:210px;top:auto;bottom:0;inset-inline-end:0;transform:none;opacity:.42}.hero-core{width:105px;height:105px;border-radius:30px}.hero-core svg{width:48px}.orbit-one{width:210px;height:120px}.orbit-two{width:170px;height:190px}.float-tag{padding:7px;font-size:7px}.tag-one{top:5%}.tag-three{top:40%}.hero-bottom{display:none}.hero-stats{gap:22px;margin-top:27px}.hero-stats b{font-size:15px}.stats-row{grid-template-columns:repeat(2,1fr);gap:9px;margin:14px 0 35px}.stats-row>div{min-height:72px;padding:11px;gap:9px}.stat-icon{width:34px;height:34px}.stats-row b{font-size:14px}.stats-row small{font-size:8px}.section-heading{align-items:start;gap:8px}.section-heading h2{font-size:17px}.section-heading p{font-size:9px;line-height:1.8}.text-link{white-space:nowrap;margin-top:18px;font-size:9px}.track-grid,.all-tracks{grid-template-columns:1fr;gap:10px}.track-card{padding:16px}.track-card p{min-height:0}.feature-grid{grid-template-columns:1fr;gap:10px}.feature-card{min-height:145px}.page-intro{padding:24px 0 17px}.page-intro h1{font-size:23px}.page-intro p{font-size:10px}.lab-grid{grid-template-columns:1fr}.lab-card{min-height:160px}.resource-grid{grid-template-columns:1fr}.challenge-panel{align-items:flex-start;gap:13px;padding:18px;flex-wrap:wrap}.challenge-icon{width:52px;height:52px}.challenge-panel>div:nth-child(2){flex:1;min-width:170px}.challenge-panel h3{font-size:14px}.challenge-score{margin-inline-start:auto}.profile-panel{gap:13px;padding:18px;flex-wrap:wrap}.profile-panel .ghost-btn{margin-inline-start:0}.profile-panel h3{font-size:13px}.path-banner{padding:23px;min-height:200px}.path-banner h1{font-size:21px}.path-banner-icon{width:75px;height:75px;border-radius:22px}.path-banner-icon svg{width:42px}.lesson-row{gap:9px;padding:12px}.lesson-row small{line-height:1.7}.lesson-time{display:none}.lesson-row b{font-size:10px}.intro-ring.ring-a{width:350px;height:350px}.intro-ring.ring-b{width:460px;height:460px}.intro-center h1{font-size:27px}.intro-center p{font-size:10px}.auth-screen{grid-template-columns:1fr}.auth-visual{display:none}.auth-panel{min-height:100svh;padding:22px 23px}.auth-form-wrap{width:100%;max-width:430px}.auth-form-wrap h1{font-size:23px}.auth-bottom{padding-bottom:8px}.filter-row{align-items:stretch;flex-direction:column}.filter-row>span{align-self:flex-end}footer{font-size:8px;gap:10px}footer span{font-size:7px}}
 @media(min-width:761px){.sidebar.open{transform:none}}
 
-/* JOKER-inspired cinematic refresh */
-:root{--joker-purple:#24112f;--joker-green:#a7e52e;--joker-violet:#8f43bd;--joker-ink:#08070d}
-.intro-screen,.auth-screen{background:radial-gradient(ellipse at 18% 20%,rgba(127,35,155,.5),transparent 42%),radial-gradient(ellipse at 82% 78%,rgba(137,205,36,.17),transparent 38%),linear-gradient(135deg,#08070d 0%,#160d20 52%,#07110c 100%)}
-.intro-screen:before,.auth-visual:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.17;background:repeating-linear-gradient(128deg,transparent 0 42px,rgba(255,255,255,.08) 43px,transparent 44px 88px),radial-gradient(circle at 70% 25%,rgba(178,255,65,.3),transparent 24%)}
-.intro-logo span,.brand-mark{background:linear-gradient(135deg,#a8e52c,#8b42b8);color:#0c0b0f;box-shadow:0 0 35px rgba(162,230,49,.25)}
-.intro-center h1,.auth-visual-copy h2{color:#fff;text-shadow:0 4px 32px rgba(160,70,200,.4)}
-.intro-center p,.auth-visual-copy p{color:#d4c6dc}
-.intro-loader{background:rgba(255,255,255,.13)}.intro-loader i{background:linear-gradient(90deg,#a8e52c,#a94fd0)}
-.auth-visual{background:radial-gradient(ellipse at 50% 40%,rgba(123,42,153,.3),transparent 42%),linear-gradient(145deg,#0b0810,#20102a 55%,#0b1309)}
-.auth-art-core{background:linear-gradient(145deg,#a6e62f,#74369d);color:#100b15;box-shadow:0 0 80px rgba(161,224,48,.24)}
-.auth-orbit{border-color:rgba(173,231,60,.35)}
-.auth-float{border-color:rgba(179,236,68,.3);background:rgba(12,10,16,.76);color:#d8f59a}
-.auth-panel{background:linear-gradient(160deg,#17121e,#0e0c13);color:#f7f2fa}
-.auth-panel h1,.auth-panel p,.auth-panel label,.auth-switch,.auth-safe{color:#eee}
-.auth-form input,.auth-form select,.input-wrap{background:#211a2a;border-color:#42334b;color:#fff}
-.auth-form input::placeholder{color:#a99aad}
-.auth-submit,.primary-btn{background:linear-gradient(110deg,#a8e52e,#8d42b9);color:#100c14}
-.language-btn,.ghost-btn{border-color:rgba(171,226,55,.3)}
-.signup-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.auth-form select{width:100%;min-height:48px;border:1px solid #42334b;border-radius:12px;padding:0 12px;font:inherit}
-.avatar-upload{position:relative;display:flex;align-items:center;gap:10px;padding:13px 14px;border:1px dashed #725381;border-radius:12px;background:#211a2a;color:#d8f59a;overflow:hidden}
-.avatar-upload input{position:absolute;inset:0;opacity:0;cursor:pointer}
-.avatar.large img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
-@media(max-width:560px){.signup-fields{grid-template-columns:1fr}}
-
-.experiment-card{margin:26px 0;padding:24px;border:1px solid rgba(168,229,46,.24);border-radius:22px;background:linear-gradient(135deg,rgba(40,23,53,.94),rgba(12,17,13,.96));box-shadow:0 18px 55px rgba(0,0,0,.2)}
-.experiment-head{display:flex;gap:16px;align-items:flex-start}.experiment-head>span{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(135deg,#a8e52e,#8b42b8);color:#100c14}.experiment-head small{color:#b9e66b;letter-spacing:.12em}.experiment-head h3{margin:6px 0;color:#fff}.experiment-head p{margin:0;color:#c6b9ce}
-.experiment-controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}.experiment-controls label{display:grid;gap:8px;color:#e9e0ee}.experiment-controls input{background:#17121e;color:white;border:1px solid #574065;border-radius:12px;padding:13px;font:inherit}
-.experiment-result{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;border-radius:16px;background:rgba(168,229,46,.09);border:1px solid rgba(168,229,46,.2);color:#fff}.experiment-result small{color:#d6c9df}.experiment-result strong{font-size:28px;color:#b9ed5d}.experiment-result strong i{font-size:13px;font-style:normal}.experiment-result span{color:#b9ed5d;font-family:monospace}
-@media(max-width:560px){.experiment-controls{grid-template-columns:1fr}.experiment-result{flex-wrap:wrap}}
-
-.intro-screen{background-image:linear-gradient(90deg,rgba(7,6,11,.97) 0%,rgba(11,8,17,.83) 46%,rgba(9,8,12,.35) 100%),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg');background-size:cover;background-position:center 35%}
-.auth-visual{background-image:linear-gradient(90deg,rgba(9,7,13,.9),rgba(19,10,26,.48)),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg');background-size:cover;background-position:center 28%}
-.hero{background-image:linear-gradient(90deg,rgba(8,7,12,.97) 0%,rgba(15,9,20,.9) 55%,rgba(12,10,15,.6)),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg');background-size:cover;background-position:center 38%}
-
 /* --- MARYAM Technology Academy: visual rebuild --- */
 :root{--accent:#7c5cff;--accent2:#00d5d2;--bg:#060914}
 .intro-screen{position:relative;isolation:isolate;background:linear-gradient(90deg,rgba(4,8,18,.97) 0%,rgba(5,10,24,.83) 45%,rgba(4,8,18,.28) 100%),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg') center 44%/cover no-repeat!important}
@@ -111,3 +76,67 @@
 .sandbox-output{display:block;width:100%;height:170px;border:1px solid #29485e;border-radius:10px;background:#080e1b}
 @media(max-width:700px){.ai-builder-grid{grid-template-columns:1fr}.ai-builder-grid label:nth-child(2){grid-column:auto}.protocol-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:430px){.protocol-grid{grid-template-columns:1fr}.lab-switcher button{flex:1;justify-content:center}}
+
+/* MARYAM premium technology visual system */
+:root{--bg:#050b16;--panel:#0b1628;--line:rgba(139,190,220,.18);--cyan:#5de4e1;--violet:#9b8cff;--text:#f2f7ff}
+body,.app{background:#050b16!important}
+.topbar{background:rgba(4,10,21,.94)!important;border-bottom:1px solid rgba(103,220,226,.18)!important}
+.brand-mark{background:linear-gradient(135deg,#18c8c5,#6656dc)!important;box-shadow:0 8px 30px #00c7c655!important}
+.hero{isolation:isolate;min-height:560px!important;border:1px solid #64d9dc55!important;border-radius:28px!important;background-image:linear-gradient(90deg,rgba(3,9,19,.97) 0%,rgba(3,10,21,.88) 42%,rgba(3,10,21,.3) 100%),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg')!important;background-position:center 44%!important;background-size:cover!important;box-shadow:0 28px 90px #0009!important}
+.hero:before{background:linear-gradient(90deg,transparent,rgba(3,10,20,.22))!important}
+.hero-image-grid{opacity:.13!important}
+.hero h1{font-size:clamp(34px,4.1vw,58px)!important;line-height:1.42!important}
+.hero h1 em{color:#70e7e1!important;text-shadow:0 0 30px #1bcacb66!important}
+.hero-copy>p{color:#d0deee!important;font-size:13px!important;max-width:540px!important}
+.eyebrow,.section-kicker{color:#73e5df!important}
+.primary-btn,.login-btn,.auth-submit{background:linear-gradient(110deg,#13bdbb,#6456df)!important;color:#fff!important;box-shadow:0 10px 28px #00bdbd35!important}
+.ghost-btn{border-color:#78dce055!important;background:rgba(5,15,29,.66)!important}
+.hero-core{background:linear-gradient(145deg,#05c7c755,#6d5be866)!important;border:1px solid #91f4ed99!important;box-shadow:0 0 90px #12c9c955!important}
+.orbit{border-color:#72e4e277!important}
+.float-tag{background:rgba(4,15,30,.9)!important;border-color:#73e2df66!important;color:#d8ffff!important}
+.stats-row>div,.side-progress,.feature-card,.track-card,.resource-card,.challenge-panel,.profile-panel{background:linear-gradient(145deg,#101e34,#091425)!important;border-color:#7bd9dd22!important}
+.track-card{min-height:275px!important;border-radius:20px!important}
+.track-card:after{opacity:.3!important}
+.track-card:hover,.feature-card:hover{transform:translateY(-5px);border-color:#6ee4df77!important;box-shadow:0 22px 48px #0007!important}
+.path-banner{min-height:270px!important;border:1px solid #63d9dc44!important;border-radius:24px!important;background-image:linear-gradient(90deg,rgba(3,10,22,.96),rgba(4,13,25,.54)),url('https://colocation.yotta.com/wp-content/uploads/2025/02/How-AI-and-ML-Are-Shaping-Data-Center-Infrastructure-and-Operations.jpg')!important;background-size:cover!important;background-position:center!important}
+.path-banner.blue{background-image:linear-gradient(90deg,rgba(3,10,22,.96),rgba(4,13,25,.55)),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg')!important}
+.path-banner.green{background-image:linear-gradient(90deg,rgba(3,10,22,.96),rgba(4,13,25,.55)),url('https://storage.googleapis.com/image_lamwork/images/1748967533_Cyber%20Security%20Analyst%20Skills%2C%20Experience%2C%20and%20Job%20Requirements.png')!important}
+.path-banner.pink{background-image:linear-gradient(90deg,rgba(12,8,28,.96),rgba(12,8,28,.55)),url('https://mdb.ad-hoc-news.de/bild/bild-2729119_1920_1080.webp')!important}
+.intro-screen{background-image:linear-gradient(90deg,rgba(3,8,17,.91),rgba(3,8,17,.48)),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg')!important;background-size:cover!important;background-position:center!important}
+.auth-screen{background:#050b16!important}
+.auth-visual{background-image:linear-gradient(180deg,rgba(3,9,19,.18),rgba(3,9,19,.86)),url('https://storage.googleapis.com/image_lamwork/images/1748967533_Cyber%20Security%20Analyst%20Skills%2C%20Experience%2C%20and%20Job%20Requirements.png')!important;background-size:cover!important;background-position:center!important}
+.auth-panel{background:linear-gradient(160deg,rgba(10,20,37,.98),rgba(5,11,22,.98))!important;border-inline-start:1px solid #64d9dc2e!important}
+.auth-panel h1{font-size:clamp(25px,3vw,36px)!important;line-height:1.5!important}
+.auth-form-wrap{max-width:490px!important}
+.auth-form label{font-size:11px!important;color:#d8e8f5!important}
+.auth-form input,.auth-form select,.input-wrap,.avatar-upload{background:#0a1729!important;border:1px solid #31506a!important;color:#f3f9ff!important;border-radius:13px!important}
+.auth-form input:focus,.auth-form select:focus,.input-wrap:focus-within{border-color:#4edbd6!important;box-shadow:0 0 0 3px #00c9c922!important}
+.auth-form input::placeholder{color:#7289a2!important}
+.auth-submit{min-height:52px!important;border-radius:14px!important}
+.auth-safe{color:#91a9c0!important}
+.academy-showcase{margin:60px 0 45px}
+.showcase-heading{max-width:680px;margin-bottom:22px}
+.showcase-heading>small,.academy-benefits>div:first-child>small{color:#63e3df;font-size:9px;letter-spacing:2px;font-weight:800}
+.showcase-heading h2,.academy-benefits h2{font-size:clamp(22px,3vw,32px);margin:12px 0;color:#f2f7ff;line-height:1.6}
+.showcase-heading p,.academy-benefits>div:first-child>p{color:#9fb1c8;font-size:12px;line-height:2}
+.showcase-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:15px}
+.showcase-tile{min-height:270px;border:1px solid #75dfe044;border-radius:20px;padding:22px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;text-align:start;gap:11px;background-size:cover;background-position:center;position:relative;overflow:hidden;isolation:isolate;transition:.25s}
+.showcase-tile:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(3,9,18,.96),rgba(3,9,18,.1))}
+.showcase-tile:hover{transform:translateY(-5px);border-color:#70e5e1}
+.showcase-tile span{font:9px ui-monospace,monospace;color:#8df0e9;letter-spacing:1.5px}
+.showcase-tile b{font-size:17px;line-height:1.7;color:#fff}
+.showcase-tile small{font-size:10px;color:#b8c9da;line-height:1.8}
+.showcase-code{background-image:url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg')}
+.showcase-ai{background-image:url('https://colocation.yotta.com/wp-content/uploads/2025/02/How-AI-and-ML-Are-Shaping-Data-Center-Infrastructure-and-Operations.jpg')}
+.showcase-cyber{background-image:url('https://www.london.ac.uk/sites/default/files/2022-05/msc-cyber-security-rh.jpg')}
+.academy-benefits{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:35px;border:1px solid #75dfe02c;border-radius:23px;background:radial-gradient(circle at 10% 10%,#155e6a44,transparent 45%),linear-gradient(140deg,#0e1b30,#091222)}
+.benefit-list{display:grid;gap:13px}
+.benefit-list article{display:flex;gap:15px;align-items:flex-start;padding:14px;border-bottom:1px solid #ffffff12}
+.benefit-list article i{font:12px ui-monospace,monospace;color:#5ee4dd;padding-top:3px}
+.benefit-list article b{font-size:12px;color:#e9f5ff}
+.benefit-list article p{margin:6px 0 0;color:#91a8c1;font-size:10px;line-height:1.8}
+.lesson-content{background:linear-gradient(145deg,#101f35,#081426)!important;border-color:#6bdedc33!important}
+.lesson-reading{background:#06101f!important;border-inline-start-color:#4edbd6!important;color:#dceafa!important;line-height:2.25!important;font-size:14px!important}
+.page-intro{padding:32px 0 24px}
+@media(max-width:900px){.showcase-grid{grid-template-columns:1fr 1fr}.showcase-code{grid-column:1/-1}.academy-benefits{grid-template-columns:1fr}}
+@media(max-width:600px){.hero{min-height:590px!important;padding:32px 22px!important}.hero-copy{max-width:100%!important}.hero-art{opacity:.22!important;inset-inline-end:-10%!important;top:70%!important}.showcase-grid{grid-template-columns:1fr}.showcase-code{grid-column:auto}.showcase-tile{min-height:210px}.academy-benefits{padding:22px}.auth-screen{min-height:100svh;background-image:linear-gradient(rgba(3,8,17,.87),rgba(3,8,17,.94)),url('https://storage.googleapis.com/image_lamwork/images/1748967533_Cyber%20Security%20Analyst%20Skills%2C%20Experience%2C%20and%20Job%20Requirements.png')!important;background-size:cover!important;background-position:center!important}.auth-visual{display:none!important}.auth-panel{background:rgba(5,12,24,.91)!important;backdrop-filter:blur(18px);min-height:100svh!important}.auth-form-wrap{max-width:100%!important}.signup-fields{grid-template-columns:1fr 1fr!important}}

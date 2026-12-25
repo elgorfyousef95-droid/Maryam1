@@ -214,3 +214,25 @@ body,.app{background:#050b16!important}
 .auth-panel{background:linear-gradient(155deg,#100d18,#0b0b14)}.auth-submit{background:linear-gradient(110deg,#a51e49,#62237d);box-shadow:0 9px 28px #a51e493b}
 @keyframes jokerDrift{to{background-position:0 500px}}@keyframes sigilPulse{50%{transform:rotate(-8deg) scale(1.04);opacity:.9}}
 @media(max-width:760px){.joker-sigil{inset-inline-end:-8%;top:20%;opacity:.55}.joker-intro-center{max-width:95vw}.joker-intro-center h1{font-size:clamp(23px,7vw,34px)}.joker-start{min-width:160px}}
+
+/* Admission journey - independent cinematic screens */
+.admission-screen{position:fixed;inset:0;z-index:1000;min-height:100dvh;display:grid;place-items:center;overflow:auto;padding:24px;background:#09070e;color:#f8edf4}
+.admission-backdrop{position:fixed;inset:0;background:radial-gradient(ellipse at 14% 20%,#871d4966,transparent 36%),radial-gradient(ellipse at 86% 78%,#58208066,transparent 38%),linear-gradient(135deg,#08070d,#180c1d 55%,#090812)}
+.admission-backdrop:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 54px,#b72b5620 55px,transparent 56px 108px);pointer-events:none}
+.admission-card{position:relative;width:min(760px,100%);max-height:calc(100dvh - 40px);overflow:auto;padding:clamp(22px,4vw,42px);border:1px solid #d45a8244;border-radius:26px;background:linear-gradient(145deg,#17101fee,#0d0a15f5);box-shadow:0 30px 100px #000a,0 0 70px #a51e4920;backdrop-filter:blur(18px)}
+.admission-brand{font-size:12px;font-weight:900;letter-spacing:4px;color:#fff;margin-bottom:28px}.admission-brand span{margin-inline-start:10px;color:#e37b9e;font-size:9px;letter-spacing:2px}
+.admission-top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#d8bfd0;font-size:13px}.admission-top b{color:#f49ab5;font-variant-numeric:tabular-nums}
+.admission-progress{height:6px;margin:14px 0 30px;border-radius:20px;background:#ffffff15;overflow:hidden}.admission-progress i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#b51f50,#9552c4);box-shadow:0 0 18px #c52b68;transition:width .25s}
+.admission-category{display:inline-flex;padding:7px 12px;border:1px solid #d45a8244;border-radius:20px;color:#e89bb5;background:#a51e491c;font-size:11px}
+.admission-card h1{font-size:clamp(20px,3vw,30px);line-height:1.65;margin:20px 0 24px;color:#fff}
+.admission-options{display:grid;gap:11px}.admission-options button{display:flex;align-items:center;gap:13px;width:100%;min-height:58px;padding:12px 15px;text-align:right;border:1px solid #ffffff18;border-radius:14px;background:#ffffff08;color:#eadce7;transition:.2s}
+.admission-options button:hover,.admission-options button.selected{border-color:#e35d89;background:linear-gradient(100deg,#a51e4930,#672b8230);box-shadow:0 0 24px #a51e4920}
+.admission-options button span{display:grid;place-items:center;width:30px;height:30px;flex:none;border-radius:9px;background:#ffffff12;color:#f1a3ba;font-weight:800}
+.admission-actions{display:flex;justify-content:space-between;gap:12px;margin-top:26px}.admission-primary,.admission-secondary{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:47px;padding:0 20px;border-radius:12px;font-weight:800;font-size:13px}
+.admission-primary{background:linear-gradient(110deg,#a51e49,#62237d);color:#fff;box-shadow:0 10px 30px #a51e4933}.admission-secondary{border:1px solid #ffffff25;background:#ffffff0a;color:#e9dce8}
+.admission-primary:disabled,.admission-secondary:disabled{opacity:.35;cursor:not-allowed}.admission-hint{display:block;margin-top:18px;color:#a995a8;font-size:11px}
+.admission-status-card{width:min(520px,100%);text-align:center}.admission-status-card h1{margin:16px 0}.admission-status-card p{color:#c9b6c7;line-height:1.9;font-size:14px}.admission-status-icon{width:76px;height:76px;display:grid;place-items:center;margin:0 auto 20px;border:1px solid #d45a8255;border-radius:24px;background:linear-gradient(145deg,#a51e4933,#62237d33);color:#f08cab;box-shadow:0 0 40px #a51e4922}
+.admission-status-pill{display:inline-flex;margin:16px auto 22px;padding:9px 16px;border-radius:30px;background:#a51e4928;border:1px solid #e35d8955;color:#f19bb5;font-size:12px;font-weight:800}
+.admission-code{width:100%;height:62px;margin:18px 0;text-align:center;letter-spacing:12px;font-size:26px;font-weight:900;color:#fff;background:#ffffff0b;border:1px solid #d45a8255;border-radius:14px;outline:none}.admission-code:focus{border-color:#ee78a0;box-shadow:0 0 0 3px #d93b7222}
+.full{width:100%}.member-id{padding:14px;margin:20px 0;border:1px dashed #d45a8266;border-radius:12px;color:#f0a0ba;letter-spacing:2px;font-weight:800;font-size:13px}
+@media(max-width:600px){.admission-screen{padding:12px}.admission-card{max-height:calc(100dvh - 24px);padding:22px 17px;border-radius:20px}.admission-actions{position:sticky;bottom:-22px;padding:14px 0 0;background:linear-gradient(transparent,#100c18 22%)}.admission-primary,.admission-secondary{padding:0 13px;font-size:12px}}

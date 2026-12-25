@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+<defs>
+ <radialGradient id="bg" cx="50%" cy="42%" r="70%"><stop stop-color="#48205d"/><stop offset=".52" stop-color="#17101f"/><stop offset="1" stop-color="#07080b"/></radialGradient>
+ <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5f44b"/><stop offset=".45" stop-color="#52a62e"/><stop offset="1" stop-color="#173d28"/></linearGradient>
+ <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf0"/><stop offset=".7" stop-color="#d8d6c8"/><stop offset="1" stop-color="#8e8b92"/></linearGradient>
+ <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6b2b8a"/><stop offset="1" stop-color="#171021"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="18"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="1200" fill="url(#bg)"/>
+<circle cx="690" cy="270" r="220" fill="#9b43c1" opacity=".18" filter="url(#blur)"/>
+<circle cx="190" cy="780" r="250" fill="#a7e52e" opacity=".1" filter="url(#blur)"/>
+<path d="M110 1200Q150 950 300 860L450 820 620 870Q790 960 840 1200Z" fill="url(#coat)"/>
+<path d="M290 880L450 1040 610 870 690 1200H210Z" fill="#17111f"/>
+<path d="M250 420Q190 280 280 130Q310 240 380 205Q430 80 475 165Q555 85 600 205Q690 150 685 330L650 470Z" fill="url(#hair)" filter="url(#shadow)"/>
+<path d="M260 390Q215 260 270 175Q300 285 380 235Q435 105 470 195Q540 120 585 240Q650 190 650 390L620 520 290 540Z" fill="url(#hair)"/>
+<path d="M305 310Q260 430 280 610Q295 790 450 850Q610 790 625 610Q640 430 590 310Q520 250 450 270Q365 260 305 310Z" fill="url(#face)" filter="url(#shadow)"/>
+<path d="M290 465Q320 360 410 400L390 500Q330 535 290 490Z" fill="#563077" opacity=".95"/>
+<path d="M490 400Q585 355 620 470L590 510Q535 525 500 490Z" fill="#563077" opacity=".95"/>
+<path d="M325 480Q365 445 405 480Q370 505 330 495Z" fill="#111018"/>
+<path d="M495 480Q540 445 585 480Q545 505 500 495Z" fill="#111018"/>
+<circle cx="370" cy="480" r="10" fill="#b7ef45"/><circle cx="545" cy="480" r="10" fill="#b7ef45"/>
+<path d="M455 475L420 625 470 635" fill="none" stroke="#8b8790" stroke-width="12" stroke-linecap="round"/>
+<path d="M325 665Q450 710 580 660Q555 790 450 790Q350 780 325 665Z" fill="#8c1e38"/>
+<path d="M340 680Q450 710 565 680Q530 735 450 742Q375 738 340 680Z" fill="#f3e7d6"/>
+<path d="M350 745Q450 765 550 735" fill="none" stroke="#431126" stroke-width="15" stroke-linecap="round"/>
+<path d="M320 640L275 680M580 635L630 675" stroke="#a32648" stroke-width="18" stroke-linecap="round"/>
+<path d="M305 340Q260 410 245 510M595 330Q660 420 655 515" fill="none" stroke="#4f9a32" stroke-width="32" stroke-linecap="round"/>
+<path d="M290 860Q450 920 610 860" fill="none" stroke="#a7e52e" stroke-opacity=".45" stroke-width="5"/>
+<text x="450" y="1110" fill="#e7f6b0" opacity=".85" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" letter-spacing="12">THE JOKER EFFECT</text>
+</svg>

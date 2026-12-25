@@ -1,0 +1,53 @@
+@import './style.css';
+
+/* Dedicated entry stylesheet for the standalone administration app.
+   The student application does not import this file. */
+html,body,#admin-root{min-height:100%;margin:0}
+body{min-width:320px;background:#09070e;color:#f8edf4}
+.admin-screen{position:fixed;inset:0;z-index:1200;overflow:auto;background:#08060d;color:#f8edf4}
+.admin-auth-screen{display:grid;place-items:center;min-height:100svh;padding:24px 14px}
+.admin-backdrop{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 90% 8%,#9d1d4b38,transparent 35%),radial-gradient(ellipse at 8% 85%,#63277a35,transparent 38%),linear-gradient(135deg,#09070e,#160c1c 55%,#09070e)}
+.admin-login-card{position:relative;z-index:1;width:min(520px,calc(100vw - 28px));margin:auto;padding:clamp(24px,5vw,42px);border:1px solid #df668a55;border-radius:24px;background:linear-gradient(145deg,#1b1022f5,#0d0a15f7);box-shadow:0 28px 90px #0009,0 0 65px #a51e4922;color:#f8edf4}
+.admin-login-card h1{font-size:clamp(25px,5vw,36px);margin:14px 0}
+.admin-login-card>small{color:#ed83a5;letter-spacing:2px;font-size:10px}
+.admin-login-card>p{color:#c6b2c3;line-height:1.9;font-size:13px}
+.admin-login-mark{width:68px;height:68px;display:grid;place-items:center;margin-bottom:20px;border:1px solid #e77e9e66;border-radius:20px;background:linear-gradient(145deg,#a51e4944,#62237d44);color:#f29bb7}
+.admin-login-card form{display:grid;gap:16px;margin-top:25px}
+.admin-login-card label{display:grid;gap:8px;color:#ead5e1;font-size:12px}
+.admin-login-card input{height:50px;padding:0 14px;border:1px solid #ffffff26;border-radius:12px;background:#ffffff0c;color:#fff;outline:none}
+.admin-login-card input:focus{border-color:#e77e9e;box-shadow:0 0 0 3px #d43e7222}
+.admin-login-foot{padding-top:14px;border-top:1px solid #ffffff18;font-size:11px!important}
+.admin-topbar,.admin-workspace{position:relative;z-index:1}
+.admin-topbar{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,72px);border-bottom:1px solid #ffffff18;background:#0b0812cc;backdrop-filter:blur(20px)}
+.admin-topbar>div{display:flex;align-items:center;gap:14px;letter-spacing:3px}
+.admin-topbar b{font-size:17px}.admin-topbar span{font-size:9px;color:#e77e9e}
+.admin-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.admin-toolbar button,.admin-topbar button{border:1px solid #ffffff25;background:#ffffff0b;border-radius:10px;padding:9px 12px;color:#f2dce8;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.admin-toolbar span{font-variant-numeric:tabular-nums;color:#f09ab5;font-size:12px}
+.admin-workspace{width:min(1180px,92vw);margin:42px auto 70px}
+.admin-heading small{font-size:10px;letter-spacing:3px;color:#ed83a5}
+.admin-heading h1{font-size:clamp(25px,4vw,42px);margin:12px 0}
+.admin-heading p,.admin-code-tools>p{color:#bca9bd;line-height:1.8}
+.admin-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}
+.admin-metrics>div{display:grid;gap:7px;padding:20px;border:1px solid #ffffff1b;border-radius:17px;background:linear-gradient(145deg,#1c1020dd,#100b17dd)}
+.admin-metrics b{font-size:28px;color:#f09ab5}.admin-metrics span{font-size:12px;color:#c8b4c6}
+.admin-section{padding:24px;margin:18px 0;border:1px solid #ffffff1b;border-radius:20px;background:#120d19df;box-shadow:0 20px 60px #0005}
+.admin-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.admin-section h2{margin:0 0 15px;font-size:19px}.admin-section-heading h2{margin:0}
+.admin-queue{display:grid;gap:12px;margin-top:18px}
+.admin-applicant{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:16px;border:1px solid #ffffff1c;border-radius:14px;background:#ffffff08}
+.admin-applicant-info{display:grid;gap:7px;flex:1}.admin-applicant-info b{color:#f1a0b8}.admin-applicant-info small{color:#bda9bc;font-size:11px}
+.admin-applicant-info details{margin-top:8px;color:#e7cbd8}.admin-applicant-info summary{cursor:pointer;color:#f19ab6;font-size:12px}
+.admin-answer-review{max-height:65vh;overflow:auto;padding:10px 14px;margin-top:8px;border-radius:10px;background:#0003}
+.admin-answer-review p{display:grid;gap:5px;padding:8px 0;border-bottom:1px solid #ffffff12;font-size:11px;color:#c9b5c6}
+.admin-review-actions{display:flex;gap:8px;flex-wrap:wrap}.admin-review-actions button{min-width:120px;min-height:38px;padding:0 13px;font-size:11px}
+.admin-empty{display:grid;justify-items:center;gap:9px;padding:35px;color:#c9b5c6;text-align:center}.admin-empty svg{color:#e68ba8}.admin-empty b{color:#fff}.admin-empty span{font-size:12px}
+.admin-code-tools{margin-top:18px;padding-top:24px}.admin-code-tools h2{font-size:19px}
+.admin-code-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.admin-code-fields label{display:grid;gap:7px;color:#ead5e1;font-size:12px}
+.admin-code-fields select,.admin-code-fields input{height:44px;min-width:0;padding:0 12px;border:1px solid #ffffff25;border-radius:10px;background:#1b1220;color:#fff}
+.admin-install-note{position:relative;z-index:2;margin:12px auto;padding:12px 16px;border:1px solid #e77e9e55;border-radius:12px;background:#321326;color:#ffe3ec;line-height:1.8}
+.admin-screen .form-alert{font-size:12px;line-height:1.8;padding:12px 14px;border-radius:10px}
+.admin-screen .error-alert{color:#ffb1b1;background:#e34b4b17;border:1px solid #e34b4b44}
+@media(max-width:760px){.admin-topbar{height:auto;min-height:72px;padding:12px 14px;gap:10px;align-items:flex-start;flex-direction:column}.admin-toolbar{width:100%;justify-content:flex-start}.admin-toolbar button{font-size:11px;padding:8px 10px}.admin-workspace{width:94vw;margin:24px auto 50px}.admin-metrics{gap:8px}.admin-metrics>div{padding:13px}.admin-metrics b{font-size:23px}.admin-metrics span{font-size:10px}.admin-section{padding:16px}.admin-applicant{flex-direction:column}.admin-review-actions{width:100%}.admin-review-actions button{flex:1}}
+@media(max-width:600px){.admin-login-card{padding:24px 18px}.admin-login-card h1{font-size:25px}.admin-code-fields{grid-template-columns:1fr}}

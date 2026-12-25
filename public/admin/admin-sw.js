@@ -1,0 +1,5 @@
+const CACHE='maryam-admin-shell-v1';
+const CORE=['/admin/','/admin.html','/admin-manifest.webmanifest','/icons/admin-192.svg','/icons/admin-512.svg'];
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>Promise.all(CORE.map(path=>cache.add(path).catch(()=>null)))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('maryam-admin-shell-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',event=>{const request=event.request;if(request.method!=='GET')return;const url=new URL(request.url);if(url.origin!==self.location.origin||url.pathname.includes('/auth/')||url.pathname.startsWith('/rest/'))return;event.respondWith((async()=>{try{const response=await fetch(request);if(response.ok&&request.destination!=='document'){const cache=await caches.open(CACHE);cache.put(request,response.clone())}return response}catch{const cache=await caches.open(CACHE);return await cache.match(request)||await cache.match('/admin.html')||Response.error()}})())});

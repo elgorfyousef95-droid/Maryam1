@@ -38,9 +38,9 @@
 .experiment-result{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;border-radius:16px;background:rgba(168,229,46,.09);border:1px solid rgba(168,229,46,.2);color:#fff}.experiment-result small{color:#d6c9df}.experiment-result strong{font-size:28px;color:#b9ed5d}.experiment-result strong i{font-size:13px;font-style:normal}.experiment-result span{color:#b9ed5d;font-family:monospace}
 @media(max-width:560px){.experiment-controls{grid-template-columns:1fr}.experiment-result{flex-wrap:wrap}}
 
-.intro-screen{background-image:linear-gradient(90deg,rgba(7,6,11,.97) 0%,rgba(11,8,17,.83) 46%,rgba(9,8,12,.35) 100%),url('/joker.svg');background-size:cover;background-position:center 35%}
-.auth-visual{background-image:linear-gradient(90deg,rgba(9,7,13,.9),rgba(19,10,26,.48)),url('/joker.svg');background-size:cover;background-position:center 28%}
-.hero{background-image:linear-gradient(90deg,rgba(8,7,12,.97) 0%,rgba(15,9,20,.9) 55%,rgba(12,10,15,.6)),url('/joker.svg');background-size:cover;background-position:center 38%}
+.intro-screen{background-image:linear-gradient(90deg,rgba(7,6,11,.97) 0%,rgba(11,8,17,.83) 46%,rgba(9,8,12,.35) 100%),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg');background-size:cover;background-position:center 35%}
+.auth-visual{background-image:linear-gradient(90deg,rgba(9,7,13,.9),rgba(19,10,26,.48)),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg');background-size:cover;background-position:center 28%}
+.hero{background-image:linear-gradient(90deg,rgba(8,7,12,.97) 0%,rgba(15,9,20,.9) 55%,rgba(12,10,15,.6)),url('https://woxmarketing.ro/assets/web-dev-DybfS0Xd.jpg');background-size:cover;background-position:center 38%}
 
 /* --- MARYAM Technology Academy: visual rebuild --- */
 :root{--accent:#7c5cff;--accent2:#00d5d2;--bg:#060914}

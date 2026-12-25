@@ -190,3 +190,27 @@ body,.app{background:#050b16!important}
 .auth-submit{background:linear-gradient(110deg,#a51e49,#62237d);box-shadow:0 9px 28px #a51e493b}
 @keyframes jokerDrift{to{background-position:0 500px}}@keyframes sigilPulse{50%{transform:rotate(-8deg) scale(1.04);opacity:.9}}
 @media(max-width:760px){.joker-sigil{inset-inline-end:-8%;top:20%;opacity:.55}.joker-intro-center{max-width:95vw}.joker-intro-center h1{font-size:clamp(23px,7vw,34px)}.joker-start{min-width:160px}}
+
+/* MARYAM cinematic gothic cyber identity */
+.joker-intro{isolation:isolate;background:radial-gradient(ellipse at 18% 48%,#7c102d66,transparent 38%),radial-gradient(ellipse at 84% 65%,#5b1b9866,transparent 42%),linear-gradient(125deg,#08070d 0%,#160b1c 48%,#080812 100%)}
+.joker-intro:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background:repeating-linear-gradient(115deg,transparent 0 42px,#a42c5933 43px,#a42c5933 44px,transparent 45px 88px);animation:jokerDrift 18s linear infinite}
+.joker-vignette{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 20%,#030207dd 100%);pointer-events:none}
+.joker-intro .intro-halo{background:#9c174a33;filter:blur(90px);width:560px;height:560px}
+.joker-intro .intro-ring{border-color:#c32b5738;box-shadow:0 0 55px #9b174a18}.joker-intro .ring-b{border-color:#8d55c733}
+.joker-intro .intro-logo>span{border-color:#d34b6d88;background:linear-gradient(145deg,#b3264c77,#55247755);box-shadow:0 0 65px #bd174c55}
+.joker-intro .intro-logo b{letter-spacing:7px;text-shadow:0 0 25px #e6386866}.joker-intro .intro-logo small{letter-spacing:2px;color:#d5a6bd}
+.joker-intro-center h1{max-width:760px;text-shadow:0 6px 35px #000;letter-spacing:.4px}.joker-intro-center>i{color:#e18aa9}.joker-intro-center p{color:#c6afc5}
+.joker-sigil{position:absolute;inset-inline-end:9%;top:18%;width:clamp(150px,20vw,270px);height:clamp(150px,20vw,270px);display:grid;place-items:center;border:1px solid #b9275744;border-radius:42% 58% 53% 47%;color:#ed315e22;font:900 clamp(90px,14vw,190px)/1 Georgia,serif;transform:rotate(-12deg);text-shadow:0 0 45px #c72d5b22;box-shadow:inset 0 0 70px #a31c4520,0 0 80px #8b174322;animation:sigilPulse 5s ease-in-out infinite}
+.joker-start{margin:22px auto 0;min-width:180px;height:49px;display:inline-flex;align-items:center;justify-content:center;gap:12px;border:1px solid #f17b9a66;border-radius:13px;background:linear-gradient(110deg,#a91e46,#5b1c78);box-shadow:0 12px 35px #a61b4b55;color:#fff;font-size:12px;font-weight:800;letter-spacing:1px;transition:.25s}
+.joker-start:hover{transform:translateY(-3px);box-shadow:0 16px 45px #c01f5c77}
+.intro-countdown{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:20px;color:#c79ab2}.countdown-ring{width:44px;height:44px;position:relative;display:grid;place-items:center}
+.countdown-ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}.countdown-ring circle{fill:none;stroke:#ffffff26;stroke-width:3}
+.countdown-ring .countdown-progress{stroke:#e34a79;stroke-dasharray:170;stroke-dashoffset:34;stroke-linecap:round;filter:drop-shadow(0 0 5px #e34a79)}
+.countdown-ring b{font-size:14px;color:#fff}.intro-countdown small{font-size:8px;letter-spacing:1.7px}
+.auth-screen{background:#09070e}.auth-visual{background:radial-gradient(ellipse at 50% 45%,#7b174477,transparent 45%),radial-gradient(ellipse at 80% 90%,#40105f88,transparent 42%),linear-gradient(145deg,#160b1a,#100c1d 60%,#250c20)}
+.auth-visual:before{background-image:linear-gradient(#ef71921a 1px,transparent 1px),linear-gradient(90deg,#ef71921a 1px,transparent 1px)}
+.auth-art-core{background:linear-gradient(145deg,#a5224d66,#55247744);border-color:#e66a9166;box-shadow:0 0 80px #b11f4c44,inset 0 0 30px #ffffff12}
+.auth-orbit{border-color:#e45a8544}.ao2{border-color:#9b64d044}.auth-float{border-color:#d84d7544;background:#1c1024ee;color:#efb4c8}
+.auth-panel{background:linear-gradient(155deg,#100d18,#0b0b14)}.auth-submit{background:linear-gradient(110deg,#a51e49,#62237d);box-shadow:0 9px 28px #a51e493b}
+@keyframes jokerDrift{to{background-position:0 500px}}@keyframes sigilPulse{50%{transform:rotate(-8deg) scale(1.04);opacity:.9}}
+@media(max-width:760px){.joker-sigil{inset-inline-end:-8%;top:20%;opacity:.55}.joker-intro-center{max-width:95vw}.joker-intro-center h1{font-size:clamp(23px,7vw,34px)}.joker-start{min-width:160px}}

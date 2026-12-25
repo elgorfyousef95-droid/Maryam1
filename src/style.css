@@ -242,7 +242,7 @@ body,.app{background:#050b16!important}
 .admin-code-tools{margin-top:26px;padding-top:22px;border-top:1px solid #ffffff1c}.admin-code-tools h2{font-size:17px;margin:0 0 14px}.admin-code-fields{display:flex;align-items:center;gap:10px;margin-bottom:12px}.admin-code-fields select,.admin-code-fields input{height:44px;min-width:0;flex:1;padding:0 12px;border:1px solid #ffffff25;border-radius:10px;background:#ffffff0c;color:#fff}.admin-code-fields option{color:#111}.generated-code{width:100%;display:grid;gap:6px;margin-top:12px;padding:15px;border:1px dashed #ed78a0;border-radius:12px;background:#a51e4920;color:#fff}.generated-code b{font-size:26px;letter-spacing:8px}.generated-code small{font-size:10px;color:#e5b5c7}
 
 /* MARYAM cinematic Joker-inspired original jester visual system */
-.intro-screen.joker-intro{isolation:isolate;background:#08060c url('/images/maryam-jester-stage.svg') center/cover no-repeat}
+.intro-screen.joker-intro{isolation:isolate;background:#08060c url('https://images.hdqwalls.com/wallpapers/joker-madness-incarnate-qk.jpg') center/cover no-repeat}
 .intro-screen.joker-intro:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#07060df2 0%,#09070edb 38%,#0a071488 68%,#08060c44 100%),linear-gradient(0deg,#07060de8,transparent 40%,#07060d55)}
 .intro-screen.joker-intro .joker-vignette{background:radial-gradient(ellipse at 78% 45%,transparent 0%,#07050b66 64%,#05040aee 100%)}
 .intro-screen.joker-intro .joker-sigil{border-color:#d13b6b88;color:#f5a0bc;background:#120a18b8;box-shadow:0 0 60px #a51e4944}
@@ -251,10 +251,10 @@ body,.app{background:#050b16!important}
 .intro-screen.joker-intro .intro-center h1{background:linear-gradient(100deg,#fff 15%,#f1a1ba 60%,#c99ae9);background-clip:text;color:transparent}
 .intro-screen.joker-intro .joker-start{background:linear-gradient(110deg,#b51f50,#662a83);border:1px solid #ff9ab955;box-shadow:0 15px 45px #9e174b55}
 .intro-screen.joker-intro .intro-ring circle:last-child{stroke:#e14e7c}
-.auth-screen{background:#07060c url('/images/maryam-jester-stage.svg') center/cover fixed no-repeat}
+.auth-screen{background:#07060c url('https://images.hdqwalls.com/wallpapers/joker-madness-incarnate-qk.jpg') center/cover fixed no-repeat}
 .auth-screen:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(90deg,#08060de8,#08060dcf 48%,#08060d9c),linear-gradient(0deg,#09060ddd,transparent 65%);z-index:0}
 .auth-screen>.auth-visual,.auth-screen>.auth-panel{position:relative;z-index:1}
-.auth-visual{background:linear-gradient(135deg,#0c0713cc,#170916b8),url('/images/maryam-jester-stage.svg') 70% center/cover no-repeat!important;border-inline-end:1px solid #d84c7c33}
+.auth-visual{background:linear-gradient(135deg,#0c0713cc,#170916b8),url('https://images.hdqwalls.com/wallpapers/joker-madness-incarnate-qk.jpg') 70% center/cover no-repeat!important;border-inline-end:1px solid #d84c7c33}
 .auth-art-core{background:radial-gradient(circle at 30% 25%,#a32b5b,#26112c 65%,#0b0911);border:1px solid #f28eae66;box-shadow:0 0 90px #a51e4940}
 .auth-art-core svg{color:#f2a1b9}
 .auth-panel{background:linear-gradient(145deg,#0b0811ed,#100a18e8)!important;backdrop-filter:blur(18px)}
@@ -285,11 +285,11 @@ body,.app{background:#050b16!important}
 .auth-signup .auth-visual{background-position:88% center!important;filter:saturate(1.08)}
 .auth-signup .auth-panel{background:linear-gradient(145deg,#110916f2,#1b0b1af0)!important}
 .auth-signup .auth-eyebrow{color:#c88ce0!important}
-.app{background:linear-gradient(180deg,#09070fef,#0b0813f2),url('/images/maryam-jester-stage.svg') center top/cover fixed no-repeat!important}
+.app{background:linear-gradient(180deg,#09070fef,#0b0813f2),url('https://images.hdqwalls.com/wallpapers/joker-madness-incarnate-qk.jpg') center top/cover fixed no-repeat!important}
 .topbar{background:#0b0712ee!important;border-bottom-color:#d34b7730!important}
 .sidebar{background:#0d0915f2!important;border-inline-end-color:#d34b7728!important}
 .brand-mark,.hero .primary-btn,.primary-btn{background:linear-gradient(110deg,#a91e4d,#602777)!important}
-.hero{background:linear-gradient(105deg,#0b0714ee,#130a19dd),url('/images/maryam-jester-stage.svg') 72% center/cover no-repeat!important;border-color:#c74a7730!important}
+.hero{background:linear-gradient(105deg,#0b0714ee,#130a19dd),url('https://images.hdqwalls.com/wallpapers/joker-madness-incarnate-qk.jpg') 72% center/cover no-repeat!important;border-color:#c74a7730!important}
 .hero h1 em{color:#ed8eaa!important}
 .track-card,.feature-card,.tech-lab-panel,.lesson-content,.profile-panel,.resource-card{background:linear-gradient(145deg,#17101fef,#0e0a16f2)!important;border-color:#d14b7626!important}
 .section-kicker,.text-link,.nav-item.active{color:#e78aa6!important}

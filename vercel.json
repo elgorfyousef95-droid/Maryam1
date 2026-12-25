@@ -1,6 +1,8 @@
 {
+ "redirects":[
+  {"source":"/admin","destination":"/admin/","permanent":true}
+ ],
  "rewrites":[
-  {"source":"/admin","destination":"/admin.html"},
   {"source":"/admin/","destination":"/admin.html"}
  ]
 }

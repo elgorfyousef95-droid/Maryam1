@@ -280,3 +280,18 @@ body,.app{background:#050b16!important}
 .admin-empty{display:grid;justify-items:center;gap:9px;padding:35px;color:#c9b5c6;text-align:center}.admin-empty svg{color:#e68ba8}.admin-empty b{color:#fff}.admin-empty span{font-size:12px}
 .admin-code-tools{margin-top:18px;padding-top:24px;border-top:0}.admin-code-tools h2{font-size:19px}
 @media(max-width:760px){.intro-screen.joker-intro{background-position:62% center}.intro-screen.joker-intro:before{background:linear-gradient(90deg,#07060df2,#09070edb 58%,#0a0714a6),linear-gradient(0deg,#07060df0,transparent 50%)}.auth-screen{background-position:65% center}.auth-screen>.auth-visual{min-height:250px}.phone-field{grid-template-columns:minmax(125px,40%) minmax(0,1fr)}.admin-workspace{margin:24px auto 50px}.admin-metrics{gap:8px}.admin-metrics>div{padding:13px}.admin-metrics b{font-size:23px}.admin-metrics span{font-size:10px}.admin-section{padding:16px}.admin-applicant{flex-direction:column}.admin-review-actions{width:100%}.admin-review-actions button{flex:1}}
+
+.auth-login .auth-visual{background-position:72% center!important}
+.auth-signup .auth-visual{background-position:88% center!important;filter:saturate(1.08)}
+.auth-signup .auth-panel{background:linear-gradient(145deg,#110916f2,#1b0b1af0)!important}
+.auth-signup .auth-eyebrow{color:#c88ce0!important}
+.app{background:linear-gradient(180deg,#09070fef,#0b0813f2),url('/images/maryam-jester-stage.svg') center top/cover fixed no-repeat!important}
+.topbar{background:#0b0712ee!important;border-bottom-color:#d34b7730!important}
+.sidebar{background:#0d0915f2!important;border-inline-end-color:#d34b7728!important}
+.brand-mark,.hero .primary-btn,.primary-btn{background:linear-gradient(110deg,#a91e4d,#602777)!important}
+.hero{background:linear-gradient(105deg,#0b0714ee,#130a19dd),url('/images/maryam-jester-stage.svg') 72% center/cover no-repeat!important;border-color:#c74a7730!important}
+.hero h1 em{color:#ed8eaa!important}
+.track-card,.feature-card,.tech-lab-panel,.lesson-content,.profile-panel,.resource-card{background:linear-gradient(145deg,#17101fef,#0e0a16f2)!important;border-color:#d14b7626!important}
+.section-kicker,.text-link,.nav-item.active{color:#e78aa6!important}
+.nav-item.active{background:#a51e4922!important}
+@media(max-width:760px){.app{background-attachment:scroll!important}.hero{background-position:66% center!important}}
